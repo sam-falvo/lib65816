@@ -262,7 +262,7 @@
 #define e0m1x1_opcode_0xF9_cycles 4
 #define e0m1x1_opcode_0xFA_cycles 4
 #define e0m1x1_opcode_0xFB_cycles 2
-#define e0m1x1_opcode_0xFC_cycles 6
+#define e0m1x1_opcode_0xFC_cycles 8
 #define e0m1x1_opcode_0xFD_cycles 4
 #define e0m1x1_opcode_0xFE_cycles 7
 #define e0m1x1_opcode_0xFF_cycles 5
@@ -522,7 +522,7 @@
 #define e0m1x0_opcode_0xF9_cycles 5
 #define e0m1x0_opcode_0xFA_cycles 5
 #define e0m1x0_opcode_0xFB_cycles 2
-#define e0m1x0_opcode_0xFC_cycles 6
+#define e0m1x0_opcode_0xFC_cycles 8
 #define e0m1x0_opcode_0xFD_cycles 5
 #define e0m1x0_opcode_0xFE_cycles 7
 #define e0m1x0_opcode_0xFF_cycles 5
@@ -782,7 +782,7 @@
 #define e0m0x1_opcode_0xF9_cycles 5
 #define e0m0x1_opcode_0xFA_cycles 4
 #define e0m0x1_opcode_0xFB_cycles 2
-#define e0m0x1_opcode_0xFC_cycles 6
+#define e0m0x1_opcode_0xFC_cycles 8
 #define e0m0x1_opcode_0xFD_cycles 5
 #define e0m0x1_opcode_0xFE_cycles 9
 #define e0m0x1_opcode_0xFF_cycles 6
@@ -1042,7 +1042,7 @@
 #define e0m0x0_opcode_0xF9_cycles 6
 #define e0m0x0_opcode_0xFA_cycles 5
 #define e0m0x0_opcode_0xFB_cycles 2
-#define e0m0x0_opcode_0xFC_cycles 6
+#define e0m0x0_opcode_0xFC_cycles 8
 #define e0m0x0_opcode_0xFD_cycles 6
 #define e0m0x0_opcode_0xFE_cycles 9
 #define e0m0x0_opcode_0xFF_cycles 6
@@ -1050,9 +1050,9 @@
 #define e0m0x0_abort_cycles 0
 #define e0m0x0_nmi_cycles 0
 #define e0m0x0_irq_cycles 0
-#define e1m1x1_opcode_0x00_cycles 8
+#define e1m1x1_opcode_0x00_cycles 7
 #define e1m1x1_opcode_0x01_cycles 6
-#define e1m1x1_opcode_0x02_cycles 8
+#define e1m1x1_opcode_0x02_cycles 7
 #define e1m1x1_opcode_0x03_cycles 4
 #define e1m1x1_opcode_0x04_cycles 5
 #define e1m1x1_opcode_0x05_cycles 3
@@ -1195,7 +1195,7 @@
 #define e1m1x1_opcode_0x8E_cycles 4
 #define e1m1x1_opcode_0x8F_cycles 5
 #define e1m1x1_opcode_0x90_cycles 2
-#define e1m1x1_opcode_0x91_cycles 5
+#define e1m1x1_opcode_0x91_cycles 6
 #define e1m1x1_opcode_0x92_cycles 5
 #define e1m1x1_opcode_0x93_cycles 7
 #define e1m1x1_opcode_0x94_cycles 4
@@ -1203,12 +1203,12 @@
 #define e1m1x1_opcode_0x96_cycles 4
 #define e1m1x1_opcode_0x97_cycles 6
 #define e1m1x1_opcode_0x98_cycles 2
-#define e1m1x1_opcode_0x99_cycles 4
+#define e1m1x1_opcode_0x99_cycles 5
 #define e1m1x1_opcode_0x9A_cycles 2
 #define e1m1x1_opcode_0x9B_cycles 2
 #define e1m1x1_opcode_0x9C_cycles 4
-#define e1m1x1_opcode_0x9D_cycles 4
-#define e1m1x1_opcode_0x9E_cycles 4
+#define e1m1x1_opcode_0x9D_cycles 5
+#define e1m1x1_opcode_0x9E_cycles 5
 #define e1m1x1_opcode_0x9F_cycles 5
 #define e1m1x1_opcode_0xA0_cycles 2
 #define e1m1x1_opcode_0xA1_cycles 6
@@ -1302,7 +1302,7 @@
 #define e1m1x1_opcode_0xF9_cycles 4
 #define e1m1x1_opcode_0xFA_cycles 4
 #define e1m1x1_opcode_0xFB_cycles 2
-#define e1m1x1_opcode_0xFC_cycles 6
+#define e1m1x1_opcode_0xFC_cycles 8
 #define e1m1x1_opcode_0xFD_cycles 4
 #define e1m1x1_opcode_0xFE_cycles 7
 #define e1m1x1_opcode_0xFF_cycles 5
