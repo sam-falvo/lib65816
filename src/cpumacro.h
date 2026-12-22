@@ -346,11 +346,8 @@
 			atmp.A = D.W + M_READ(PC.A); atmp.B.B = 0; PC.W.PC++;		\
 			a.B.L = M_READ(atmp.A); a.B.H = M_READ(atmp.A+1); a.B.B = DB;	\
 			a.A += Y.W;
-/* stores and read-modify-write: the index cycle is always taken (in the base count) */
-#define O_dix_w(a)	if (D.B.L) cpu_cycle_count++;					\
-			atmp.A = D.W + M_READ(PC.A); atmp.B.B = 0; PC.W.PC++;		\
-			a.B.L = M_READ(atmp.A); a.B.H = M_READ(atmp.A+1); a.B.B = DB;	\
-			a.A += Y.W;
+/* stores and read-modify-write: no page crossing penalty here anyway */
+#define O_dix_w(a)	O_dix(a)
 
 #endif
 
@@ -395,18 +392,14 @@
 #define O_axx(a)	a.B.L = M_READ(PC.A); a.B.H = M_READ(PC.A+1); a.B.B = DB;	\
 			a.A += X.W;							\
 			PC.W.PC+=2
-/* stores and read-modify-write: the index cycle is always taken (in the base count) */
-#define O_axx_w(a)	a.B.L = M_READ(PC.A); a.B.H = M_READ(PC.A+1); a.B.B = DB;	\
-			a.A += X.W;							\
-			PC.W.PC+=2
+/* stores and read-modify-write: no page crossing penalty here anyway */
+#define O_axx_w(a)	O_axx(a)
 
 #define O_axy(a)	a.B.L = M_READ(PC.A); a.B.H = M_READ(PC.A+1); a.B.B = DB;	\
 			a.A += Y.W;							\
 			PC.W.PC+=2
-/* stores and read-modify-write: the index cycle is always taken (in the base count) */
-#define O_axy_w(a)	a.B.L = M_READ(PC.A); a.B.H = M_READ(PC.A+1); a.B.B = DB;	\
-			a.A += Y.W;							\
-			PC.W.PC+=2
+/* stores and read-modify-write: no page crossing penalty here anyway */
+#define O_axy_w(a)	O_axy(a)
 #endif
 
 #else
