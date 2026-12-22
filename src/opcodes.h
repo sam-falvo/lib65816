@@ -253,7 +253,7 @@ BEGIN_CPU_FUNC(opcode_0x1D)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x1E)
-	O_axx(opaddr);					/* ASL a,x */
+	O_axx_w(opaddr);					/* ASL a,x */
 	C_ASL(opaddr);
 END_CPU_FUNC
 
@@ -441,7 +441,7 @@ BEGIN_CPU_FUNC(opcode_0x3D)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x3E)
-	O_axx(opaddr);					/* ROL a,x */
+	O_axx_w(opaddr);					/* ROL a,x */
 	C_ROL(opaddr);
 END_CPU_FUNC
 
@@ -647,7 +647,7 @@ BEGIN_CPU_FUNC(opcode_0x5D)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x5E)
-	O_axx(opaddr);					/* LSR a,x */
+	O_axx_w(opaddr);					/* LSR a,x */
 	C_LSR(opaddr);
 END_CPU_FUNC
 
@@ -835,7 +835,7 @@ BEGIN_CPU_FUNC(opcode_0x7D)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x7E)
-	O_axx(opaddr);					/* ROR a,x */
+	O_axx_w(opaddr);					/* ROR a,x */
 	C_ROR(opaddr);
 END_CPU_FUNC
 
@@ -949,7 +949,7 @@ BEGIN_CPU_FUNC(opcode_0x90)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x91)
-	O_dix(opaddr);					/* STA (d),y */
+	O_dix_w(opaddr);					/* STA (d),y */
 	C_STA(opaddr);
 END_CPU_FUNC
 
@@ -992,7 +992,7 @@ BEGIN_CPU_FUNC(opcode_0x98)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x99)
-	O_axy(opaddr);					/* STA a,y */
+	O_axy_w(opaddr);					/* STA a,y */
 	C_STA(opaddr);
 END_CPU_FUNC
 
@@ -1018,12 +1018,12 @@ BEGIN_CPU_FUNC(opcode_0x9C)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x9D)
-	O_axx(opaddr);					/* STA a,x */
+	O_axx_w(opaddr);					/* STA a,x */
 	C_STA(opaddr);
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0x9E)
-	O_axx(opaddr);					/* STZ a,x */
+	O_axx_w(opaddr);					/* STZ a,x */
 	C_STZ(opaddr);
 END_CPU_FUNC
 
@@ -1405,7 +1405,7 @@ BEGIN_CPU_FUNC(opcode_0xDD)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0xDE)
-	O_axx(opaddr);					/* DEC a,x */
+	O_axx_w(opaddr);					/* DEC a,x */
 	C_DEC(opaddr);
 END_CPU_FUNC
 
@@ -1609,7 +1609,7 @@ BEGIN_CPU_FUNC(opcode_0xFD)
 END_CPU_FUNC
 
 BEGIN_CPU_FUNC(opcode_0xFE)
-	O_axx(opaddr);					/* INC a,x */
+	O_axx_w(opaddr);					/* INC a,x */
 	C_INC(opaddr);
 END_CPU_FUNC
 

@@ -227,6 +227,16 @@ void CPU_modeSwitch(void);
 
 void CPU_debug(void);
 
+/* log the CPU state to a string buffer (for monitor / trace); returns number of chars printed */
+
+int CPU_log(char *line, int maxlen);
+
+/* 65816 disassembler output; 
+ * stat is a pointer to a status-register like location to use X and M bits
+ * (and modifying while reading SEP and REP opcodes)
+ * returns the number of bytes disassembled */
+int CPU_dis(char *line, int maxlen, int addr, unsigned char *stat, unsigned char (*peek)(int addr));
+
 /* Set the output file of the debugger trace output. */
 /* Default is stdout */
 
